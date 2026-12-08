@@ -1,25 +1,24 @@
-- links_category: This is the first categrory
+- links_category: 作品相关链接
   has_thumbnail: true
   list:
-      - name: Jack's Blog
+      - name: 冯晶晶的设计笔记
         link: https://example.com
-        description: I will refresh my article every day.
+        description: 记录设计灵感、创作过程与作品总结。
         avatar: /images/avatar-0.jpg
         thumbnail: /images/desc-image.jpg # has_thumbnail 为 true 时才需要
- 
-- links_category: This is the second categrory
+
+- links_category: 合作伙伴
   has_thumbnail: false
   list:
-      - name: Partner Link 1
+      - name: 合作伙伴一
         link: https://example.com
-        description: Example Site Imformation
+        description: 设计与开发方向的交流伙伴。
         avatar: /images/avatar-1.jpg
-      - name: Partner Link 2
+      - name: 合作伙伴二
         link: https://example.com
-        description: Example Site Description
+        description: 共同探索动漫视觉创作的伙伴。
         avatar: /images/avatar-2.png
-      - name: Partner Link 3
+      - name: 合作伙伴三
         link: https://example.com
-        description: Example Site Description
+        description: 技术分享与项目协作伙伴。
         avatar: /images/avatar-3.png
- 

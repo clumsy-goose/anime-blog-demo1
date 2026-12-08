@@ -1,40 +1,24 @@
 ---
-title: Study Note
-banner: "something to mark"
+title: 作品三：学习笔记与知识整理
+banner: 学习成果展示
 cover: https://japan.net.vn/images/uploads/2018/05/15/4-top-10-phim-hoat-hinh-anime.jpg
 ---
-Welcome to [Hexo](https://hexo.io/)! This is your very first post. Check [documentation](https://hexo.io/docs/) for more info. If you get any problems when using Hexo, you can find the answer in [troubleshooting](https://hexo.io/docs/troubleshooting.html) or you can ask me on [GitHub](https://github.com/hexojs/hexo/issues).
 
-## Quick Start
+这是冯晶晶作品集中的学习成果展示，记录我在设计与前端开发学习过程中的思考。
 
-### Create a new post
+## 项目简介
 
-``` bash
-$ hexo new "My New Post"
-```
+我把零散的知识点整理成结构化的学习笔记，内容涵盖视觉设计基础、页面布局、交互细节与主题定制等方向。
 
-More info: [Writing](https://hexo.io/docs/writing.html)
+## 主要工作
 
-### Run server
+- 按主题归纳设计原则与常用组件
+- 记录前端实现中的关键步骤与注意事项
+- 对比不同布局方案的优缺点
+- 将实践经验沉淀为可复用的检查清单
 
-``` bash
-$ hexo server
-```
+## 作品亮点
 
-More info: [Server](https://hexo.io/docs/server.html)
+笔记不只是资料汇总，更关注「如何应用」：每一项知识点都会配上对应的场景说明，方便后续回顾与复用。
 
-### Generate static files
-
-``` bash
-$ hexo generate
-```
-
-More info: [Generating](https://hexo.io/docs/generating.html)
-
-### Deploy to remote sites
-
-``` bash
-$ hexo deploy
-```
-
-More info: [Deployment](https://hexo.io/docs/one-command-deployment.html)
+欢迎在冯晶晶的作品集中继续查看其他作品与创作记录。

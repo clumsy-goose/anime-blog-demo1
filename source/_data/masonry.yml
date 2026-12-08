@@ -1,31 +1,31 @@
 - image: /images/1.jpg
-  title: Image title 1
-  description: Lorem ipsum dolor sit amet, consectetur adipiscing elit. Donec euismod
+  title: 动漫视觉作品一
+  description: 以角色配色和动态构图为主题的视觉练习。
 
 - image: /images/2.jpg
-  title: Lorem ipsum 2
-  description: Lorem ipsum dolor sit amet
+  title: 动漫视觉作品二
+  description: 围绕场景氛围与光影表现展开的插画创作。
 
 - image: /images/3.jpg
-  title: Lorem ipsum 3
-  description: Lorem ipsum dolor sit amet
+  title: 动漫视觉作品三
+  description: 结合排版与色彩设计的海报习作。
 
 - image: /images/4.jpg
-  title: Lorem ipsum 4
-  description: Lorem ipsum dolor sit amet
+  title: 动漫视觉作品四
+  description: 记录一次从草图到成稿的完整创作过程。
 
 - image: /images/5.webp
-  title: Lorem ipsum 5
-  description: Lorem ipsum dolor sit amet
+  title: 动漫视觉作品五
+  description: 尝试用冷暖对比强化画面的情绪表达。
 
 - image: /images/6.jpg
-  title: Lorem ipsum 6
-  description: Lorem ipsum dolor sit amet
+  title: 动漫视觉作品六
+  description: 以日常场景为灵感的角色设定练习。
 
 - image: /images/7.png
-  title: Lorem ipsum 7
-  description: Lorem ipsum dolor sit amet
+  title: 动漫视觉作品七
+  description: 探索不同笔触质感在数字绘画中的应用。
 
 - image: /images/8.jpg
-  title: Lorem ipsum 8
-  description: Lorem ipsum dolor sit amet
+  title: 动漫视觉作品八
+  description: 作品集视觉风格的阶段性总结与回顾。

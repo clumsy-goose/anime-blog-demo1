@@ -1,6 +1,6 @@
-# 动漫博客模板
+# 冯晶晶的作品集
 
-一个专为动漫爱好者设计的个人博客模板，采用现代前端技术栈构建。它具有交互式 Live2D 角色动画和使用 particles.js 的动态粒子背景效果，创造出沉浸式的动漫风格体验。本项目为动漫文化爱好者提供了一个美观且实用的博客解决方案。
+冯晶晶的个人作品集，采用现代前端技术栈构建，用于展示设计、开发与创作成果。网站保留交互式 Live2D 角色动画和使用 particles.js 的动态粒子背景效果，营造出沉浸式的动漫风格体验。
 
 ![许可证](https://img.shields.io/badge/license-MIT-blue.svg)
 ![Node 版本](https://img.shields.io/badge/node-%3E%3D16.0.0-brightgreen.svg)
@@ -86,11 +86,11 @@ date: 2024-03-21 12:00:00
 在 `config/site.yml` 中配置：
 
 ```yaml
-title: 我的动漫博客
-subtitle: 分享动漫文化
-description: 一个关于动漫文化的个人博客
-keywords: 动漫,ACG,文化
-author: 你的名字
+title: 冯晶晶的作品集
+subtitle: 记录作品与创作过程
+description: 冯晶晶的个人作品集，展示设计、开发与创作成果。
+keywords: 冯晶晶,作品集,设计,开发,创作
+author: 冯晶晶
 language: zh-CN
 timezone: Asia/Shanghai
 ```

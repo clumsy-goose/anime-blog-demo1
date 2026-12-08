@@ -1,10 +1,10 @@
 info:
   # Site title
-  title: Jack's Blog
+  title: 冯晶晶的作品集
   # Site subtitle
-  subtitle: Your personal blog journey.
+  subtitle: 记录作品与创作过程
   # Author name
-  author: Jack
+  author: 冯晶晶
   # Site URL
   url: https://your-domain.com
 # BASIC INFORMATION <<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<< end
@@ -83,7 +83,7 @@ global:
   open_graph:
     enable: true
     image: /images/og.webp  # default og:image
-    description: This is your blog.
+    description: 冯晶晶的个人作品集，展示设计、开发与创作成果。
   # Google Analytics
   google_analytics:
     enable: false # Whether to enable Google Analytics
@@ -117,10 +117,10 @@ home_banner:
     light: /images/main_bg_ligth.jpg # light mode
     dark: /images/main_bg.jpg # dark mode
   # Home banner title
-  title: Jack's Blog
+  title: 冯晶晶的作品集
   # Home banner subtitle
   subtitle:
-    text: ['Welcome to my blog'] # subtitle text, array
+    text: ['展示作品，记录创作'] # subtitle text, array
     hitokoto:  # Hitokoto Configuration
       enable: false # Whether to enable hitokoto
       show_author: true # Whether to show author
@@ -159,7 +159,7 @@ home_banner:
     style: default # default, reverse, center
     # Social links
     links:
-      github:  https://github.com/EvanNotFound/hexo-theme-redefine # your GitHub URL
+      github:  # your GitHub URL
       instagram: # your Instagram URL
       zhihu:  # your ZhiHu URL
       # twitter:  https://x.com/TencentCloudEO # your twitter URL
@@ -195,7 +195,7 @@ navbar:
       path: /archives 
       icon: fa-regular fa-archive # can be empty
     Github: 
-      path: https://github.com/EvanNotFound
+      path: https://github.com/
       icon: fa-brands fa-github
       # submenus:
       #   Link1: /link1
@@ -325,7 +325,7 @@ articles:
     # Whether to enable article recommendation
     enable: false
     # Article recommendation title
-    title: Recommended Reading
+    title: 推荐作品
     # Max number of articles to display
     limit: 3
     # Max number of articles to display mobile
@@ -353,7 +353,7 @@ comment:
     # Waline comment system. See https://waline.js.org/
     waline:
       serverUrl: https://ifpx3kuv.api.lncldglobal.com # Waline server URL. e.g. https://example.example.com
-      lang: en-US # Waline language. e.g. zh-CN, en-US. See https://waline.js.org/guide/client/i18n.html
+      lang: zh-CN # Waline language. e.g. zh-CN, en-US. See https://waline.js.org/guide/client/i18n.html
       emoji: [] # Waline emojis, see https://waline.js.org/guide/features/emoji.html
       recaptchaV3Key: # Google reCAPTCHA v3 key. See https://waline.js.org/reference/client/props.html#recaptchav3key
       turnstileKey: # Turnstile key. See https://waline.js.org/reference/client/props.html#turnstilekey
@@ -380,7 +380,7 @@ comment:
       strict: 0 # Whether to enable strict mode. e.g. 0, 1
       reactions_enabled: 1 # Whether to enable reactions. e.g. 0, 1
       emit_metadata: 0 # Whether to emit metadata. e.g. 0, 1
-      lang: en # Giscus language. e.g. en, zh-CN, zh-TW
+      lang: zh-CN # Giscus language. e.g. en, zh-CN, zh-TW
       input_position: bottom # Place the comment box above/below the comments. e.g. top, bottom
       loading: lazy # Load the comments lazily
 # COMMENT <<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<< end

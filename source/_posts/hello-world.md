@@ -1,40 +1,24 @@
 ---
-title: Hello World
-banner: "this is test page"
+title: 作品一：动漫主题个人博客
+banner: 作品展示
 cover: https://images.bauerhosting.com/empire/2024/05/01-Princess-Mononoke.jpg?ar=16%3A9&fit=crop&crop=top&auto=format&w=1440&q=80
 ---
-Welcome to [Hexo](https://hexo.io/)! This is your very first post. Check [documentation](https://hexo.io/docs/) for more info. If you get any problems when using Hexo, you can find the answer in [troubleshooting](https://hexo.io/docs/troubleshooting.html) or you can ask me on [GitHub](https://github.com/hexojs/hexo/issues).
 
-## Quick Start
+这是冯晶晶作品集中的第一个展示项目：一个以动漫风格为灵感的个人博客。
 
-### Create a new post
+## 项目简介
 
-``` bash
-$ hexo new "My New Post"
-```
+该作品将动漫视觉元素与现代前端技术结合，重点呈现沉浸式阅读体验和个性化的页面表达。整体设计注重色彩氛围、动效反馈与内容层级，让访问者能够快速了解作品背后的创意。
 
-More info: [Writing](https://hexo.io/docs/writing.html)
+## 主要工作
 
-### Run server
+- 设计首页横幅、导航与文章卡片等核心视觉模块
+- 实现亮色与暗色两种主题模式
+- 接入粒子背景与 Live2D 角色动画，增强页面氛围
+- 适配桌面端与移动端布局，保证不同设备上的阅读体验
 
-``` bash
-$ hexo server
-```
+## 作品亮点
 
-More info: [Server](https://hexo.io/docs/server.html)
+作品强调「视觉叙事」：通过封面图、动效和排版共同营造动漫氛围，同时保留博客清晰、易读的内容结构。
 
-### Generate static files
-
-``` bash
-$ hexo generate
-```
-
-More info: [Generating](https://hexo.io/docs/generating.html)
-
-### Deploy to remote sites
-
-``` bash
-$ hexo deploy
-```
-
-More info: [Deployment](https://hexo.io/docs/one-command-deployment.html)
+更多作品与创作过程，请浏览冯晶晶的作品集其他页面。
